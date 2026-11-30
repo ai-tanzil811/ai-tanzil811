@@ -29,16 +29,7 @@ I'm a Computer Science undergraduate student at United International University.
 - **Tools:** Git, VS Code, npm
 - **Databases:** MySQL
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <a href="https://github.com/ai-tanzil811">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ai-tanzil811&show_icons=true&theme=radical" width="48%" alt="Ashraful's GitHub Stats" />
-  </a>
-  <a href="https://github.com/ai-tanzil811">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ai-tanzil811&layout=compact&theme=radical" width="48%" alt="Top Languages" />
-  </a>
-</p>
 
 ## Connect with Me
 
