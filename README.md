@@ -1,10 +1,10 @@
 # Hi there, I'm Ashraful Islam Tanzil! 👋
 
-[![CS Undergrad](https://img.shields.io/badge/CS-Undergrad-blue?style=for-the-badge)](https://github.com/ai-tanzil811)
+[![AI and Data Science](https://img.shields.io/badge/CS-Undergrad-blue?style=for-the-badge)](https://github.com/ai-tanzil811)
 [![University](https://img.shields.io/badge/United_International_University-FF6B00?style=for-the-badge)](https://www.uiu.ac.bd/)
 
 ### 👨‍💻 About Me
-I'm a Computer Science undergraduate student at **United International University**. I enjoy building full-stack web applications, exploring machine learning, and developing practical software solutions.
+I'm a Computer Science grad from **United International University**. I enjoy building full-stack web applications, exploring machine learning, and developing practical software solutions.
 
 - 🔭 **Currently working on:** Terminal-based portfolio concepts, Green AI & decision-support research, and HCI web projects.
 - 🌱 **Exploring:** Machine Learning models, interactive UI design, and scalable backend architectures.
