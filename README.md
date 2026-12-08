@@ -50,10 +50,9 @@ I'm a Computer Science grad from **United International University**. I enjoy bu
 ---
 
 ### 📊 GitHub Stats
-
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ai-tanzil811&show_icons=true&theme=tokyonight" alt="Ashraful's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ai-tanzil811&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ai-tanzil811&show_icons=true&theme=tokyonight" alt="Ashraful's GitHub stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ai-tanzil811&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
 </p>
 
 ---
