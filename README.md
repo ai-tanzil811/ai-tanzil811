@@ -1,5 +1,5 @@
 # Hi there, I'm Ashraful Islam Tanzil! 👋
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-aitanzil.me-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aitanzil.me)
 [![AI and Data Science](https://img.shields.io/badge/CS-Undergrad-blue?style=for-the-badge)](https://github.com/ai-tanzil811)
 [![University](https://img.shields.io/badge/United_International_University-FF6B00?style=for-the-badge)](https://www.uiu.ac.bd/)
 
