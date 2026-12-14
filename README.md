@@ -1,7 +1,6 @@
 # Hi there, I'm Ashraful Islam Tanzil! 👋
 [![Portfolio](https://img.shields.io/badge/Portfolio-aitanzil.me-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aitanzil.me)
-[![AI and Data Science](https://img.shields.io/badge/CS-Undergrad-blue?style=for-the-badge)](https://github.com/ai-tanzil811)
-[![University](https://img.shields.io/badge/United_International_University-FF6B00?style=for-the-badge)](https://www.uiu.ac.bd/)
+
 
 ### 👨‍💻 About Me
 I'm a Computer Science grad from **United International University**. I enjoy building full-stack web applications, exploring machine learning, and developing practical software solutions.
@@ -9,21 +8,6 @@ I'm a Computer Science grad from **United International University**. I enjoy bu
 - 🔭 **Currently working on:** Terminal-based portfolio concepts, Green AI & decision-support research, and HCI web projects.
 - 🌱 **Exploring:** Machine Learning models, interactive UI design, and scalable backend architectures.
 - 💬 **Ask me about:** Web development, Python, JavaScript, or any of my open-source repositories below.
-
----
-
-### 🚀 Featured Repositories
-
-| Project | Description | Focus Area |
-| :--- | :--- | :--- |
-| **[terminal_based_portfolio](https://github.com/ai-tanzil811/terminal_based_portfolio)** | Interactive terminal-style developer portfolio | Frontend / UI |
-| **[Green-AI-Decision-Support-Frameworks](https://github.com/ai-tanzil811/Green-AI-Decision-Support-Frameworks)** | Research notebooks and sustainability experiments | AI / Research |
-| **[MediVault](https://github.com/ai-tanzil811/MediVault)** | Medical inventory and ordering management system | Full-Stack |
-| **[HCI-PROJECT](https://github.com/ai-tanzil811/HCI-PROJECT)** | Human-Computer Interaction focused web application | HCI / JavaScript |
-| **[ML_practice](https://github.com/ai-tanzil811/ML_practice)** | Machine learning algorithms and practice notebooks | Machine Learning |
-| **[WebProject](https://github.com/ai-tanzil811/WebProject)** | Web programming and responsive UI practice | Web Dev |
-
----
 
 ### 🛠️ Tech Stack
 
